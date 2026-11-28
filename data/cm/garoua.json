@@ -19,46 +19,46 @@
   13.574765,
   9.420701
  ],
- "overture_release": "2026-10-21.0",
+ "overture_release": "2026-11-18.0",
  "confidence_min": 0.5,
  "counts": {
-  "places": 124,
+  "places": 125,
   "with_website": 40,
-  "without_website": 84,
-  "share_without_website": 0.6774,
+  "without_website": 85,
+  "share_without_website": 0.68,
   "without_website_with_phone": 43,
-  "without_website_with_social": 83
+  "without_website_with_social": 84
  },
  "excluded": {
-  "below_confidence": 49,
+  "below_confidence": 57,
   "permanently_closed": 0
  },
- "uncategorised": 4,
+ "uncategorised": 3,
  "blank_website_entries": 0,
  "top_categories": [
   {
    "category": "hotel",
    "places": 11,
-   "with_website": 3,
-   "without_website": 8,
-   "share_without_website": 0.7273
-  },
-  {
-   "category": "college_university",
-   "places": 6,
-   "with_website": 3,
-   "without_website": 3,
-   "share_without_website": 0.5
+   "with_website": 2,
+   "without_website": 9,
+   "share_without_website": 0.8182
   },
   {
    "category": "government_office",
-   "places": 6,
-   "with_website": 3,
+   "places": 7,
+   "with_website": 4,
    "without_website": 3,
-   "share_without_website": 0.5
+   "share_without_website": 0.4286
   },
   {
    "category": "place_of_learning",
+   "places": 7,
+   "with_website": 2,
+   "without_website": 5,
+   "share_without_website": 0.7143
+  },
+  {
+   "category": "college_university",
    "places": 6,
    "with_website": 2,
    "without_website": 4,
@@ -86,13 +86,6 @@
    "share_without_website": 1.0
   },
   {
-   "category": "bank_or_credit_union",
-   "places": 4,
-   "with_website": 1,
-   "without_website": 3,
-   "share_without_website": 0.75
-  },
-  {
    "category": "christian_place_of_worship",
    "places": 4,
    "with_website": 1,
@@ -105,35 +98,49 @@
    "with_website": 0,
    "without_website": 4,
    "share_without_website": 1.0
+  },
+  {
+   "category": "lodging",
+   "places": 4,
+   "with_website": 3,
+   "without_website": 1,
+   "share_without_website": 0.25
   }
  ],
  "category_groups": [
   {
    "category": "education",
    "places": 22,
-   "with_website": 7,
-   "without_website": 15,
-   "share_without_website": 0.6818
+   "with_website": 6,
+   "without_website": 16,
+   "share_without_website": 0.7273
   },
   {
    "category": "services_and_business",
-   "places": 19,
-   "with_website": 8,
-   "without_website": 11,
-   "share_without_website": 0.5789
+   "places": 18,
+   "with_website": 9,
+   "without_website": 9,
+   "share_without_website": 0.5
   },
   {
    "category": "shopping",
-   "places": 17,
+   "places": 18,
    "with_website": 7,
-   "without_website": 10,
-   "share_without_website": 0.5882
+   "without_website": 11,
+   "share_without_website": 0.6111
   },
   {
    "category": "lodging",
    "places": 15,
-   "with_website": 6,
-   "without_website": 9,
+   "with_website": 5,
+   "without_website": 10,
+   "share_without_website": 0.6667
+  },
+  {
+   "category": "community_and_government",
+   "places": 10,
+   "with_website": 4,
+   "without_website": 6,
    "share_without_website": 0.6
   },
   {
@@ -144,18 +151,11 @@
    "share_without_website": 0.9
   },
   {
-   "category": "community_and_government",
-   "places": 9,
-   "with_website": 3,
-   "without_website": 6,
-   "share_without_website": 0.6667
-  },
-  {
    "category": "cultural_and_historic",
-   "places": 8,
+   "places": 9,
    "with_website": 1,
-   "without_website": 7,
-   "share_without_website": 0.875
+   "without_website": 8,
+   "share_without_website": 0.8889
   },
   {
    "category": "health_care",
@@ -165,18 +165,18 @@
    "share_without_website": 1.0
   },
   {
-   "category": "arts_and_entertainment",
-   "places": 6,
-   "with_website": 2,
-   "without_website": 4,
-   "share_without_website": 0.6667
+   "category": "travel_and_transportation",
+   "places": 7,
+   "with_website": 4,
+   "without_website": 3,
+   "share_without_website": 0.4286
   },
   {
-   "category": "travel_and_transportation",
-   "places": 6,
-   "with_website": 3,
+   "category": "arts_and_entertainment",
+   "places": 5,
+   "with_website": 2,
    "without_website": 3,
-   "share_without_website": 0.5
+   "share_without_website": 0.6
   },
   {
    "category": "sports_and_recreation",
@@ -187,9 +187,9 @@
   }
  ],
  "run": {
-  "computed_at": "2026-10-28T11:21:55Z",
-  "query_seconds": 1.7,
-  "bytes_read": 948940,
+  "computed_at": "2026-11-28T14:12:20Z",
+  "query_seconds": 1.3,
+  "bytes_read": 989593,
   "get_requests": 8,
   "head_requests": 0
  }
