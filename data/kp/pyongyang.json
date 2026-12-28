@@ -19,15 +19,15 @@
   126.403328,
   39.305592
  ],
- "overture_release": "2026-11-18.0",
+ "overture_release": "2026-12-16.0",
  "confidence_min": 0.5,
  "counts": {
-  "places": 136,
-  "with_website": 50,
-  "without_website": 86,
-  "share_without_website": 0.6324,
-  "without_website_with_phone": 3,
-  "without_website_with_social": 86
+  "places": 138,
+  "with_website": 48,
+  "without_website": 90,
+  "share_without_website": 0.6522,
+  "without_website_with_phone": 6,
+  "without_website_with_social": 90
  },
  "excluded": {
   "below_confidence": 22,
@@ -38,17 +38,10 @@
  "top_categories": [
   {
    "category": "historic_site",
-   "places": 28,
+   "places": 29,
    "with_website": 4,
-   "without_website": 24,
-   "share_without_website": 0.8571
-  },
-  {
-   "category": "hotel",
-   "places": 9,
-   "with_website": 4,
-   "without_website": 5,
-   "share_without_website": 0.5556
+   "without_website": 25,
+   "share_without_website": 0.8621
   },
   {
    "category": "stadium_arena",
@@ -56,6 +49,13 @@
    "with_website": 5,
    "without_website": 4,
    "share_without_website": 0.4444
+  },
+  {
+   "category": "hotel",
+   "places": 8,
+   "with_website": 4,
+   "without_website": 4,
+   "share_without_website": 0.5
   },
   {
    "category": "train_station",
@@ -74,9 +74,9 @@
   {
    "category": "government_office",
    "places": 6,
-   "with_website": 3,
-   "without_website": 3,
-   "share_without_website": 0.5
+   "with_website": 2,
+   "without_website": 4,
+   "share_without_website": 0.6667
   },
   {
    "category": "college_university",
@@ -110,10 +110,10 @@
  "category_groups": [
   {
    "category": "cultural_and_historic",
-   "places": 38,
+   "places": 39,
    "with_website": 8,
-   "without_website": 30,
-   "share_without_website": 0.7895
+   "without_website": 31,
+   "share_without_website": 0.7949
   },
   {
    "category": "arts_and_entertainment",
@@ -124,24 +124,17 @@
   },
   {
    "category": "travel_and_transportation",
-   "places": 17,
+   "places": 18,
    "with_website": 5,
-   "without_website": 12,
-   "share_without_website": 0.7059
+   "without_website": 13,
+   "share_without_website": 0.7222
   },
   {
    "category": "community_and_government",
-   "places": 15,
-   "with_website": 5,
-   "without_website": 10,
-   "share_without_website": 0.6667
-  },
-  {
-   "category": "lodging",
-   "places": 10,
+   "places": 16,
    "with_website": 4,
-   "without_website": 6,
-   "share_without_website": 0.6
+   "without_website": 12,
+   "share_without_website": 0.75
   },
   {
    "category": "education",
@@ -149,6 +142,13 @@
    "with_website": 3,
    "without_website": 6,
    "share_without_website": 0.6667
+  },
+  {
+   "category": "lodging",
+   "places": 9,
+   "with_website": 4,
+   "without_website": 5,
+   "share_without_website": 0.5556
   },
   {
    "category": "food_and_drink",
@@ -181,9 +181,9 @@
   {
    "category": "lifestyle_services",
    "places": 3,
-   "with_website": 3,
-   "without_website": 0,
-   "share_without_website": 0.0
+   "with_website": 2,
+   "without_website": 1,
+   "share_without_website": 0.3333
   },
   {
    "category": "shopping",
@@ -194,10 +194,10 @@
   }
  ],
  "run": {
-  "computed_at": "2026-11-28T14:12:29Z",
+  "computed_at": "2026-12-28T14:16:33Z",
   "query_seconds": 0.8,
-  "bytes_read": 1048576,
-  "get_requests": 8,
+  "bytes_read": 6860,
+  "get_requests": 1,
   "head_requests": 0
  }
 }

@@ -18,43 +18,43 @@
   23.735332,
   -5.990238
  ],
- "overture_release": "2026-11-18.0",
+ "overture_release": "2026-12-16.0",
  "confidence_min": 0.5,
  "counts": {
-  "places": 103,
-  "with_website": 24,
-  "without_website": 79,
-  "share_without_website": 0.767,
-  "without_website_with_phone": 52,
-  "without_website_with_social": 77
+  "places": 113,
+  "with_website": 28,
+  "without_website": 85,
+  "share_without_website": 0.7522,
+  "without_website_with_phone": 53,
+  "without_website_with_social": 84
  },
  "excluded": {
-  "below_confidence": 25,
+  "below_confidence": 21,
   "permanently_closed": 0
  },
- "uncategorised": 2,
+ "uncategorised": 3,
  "blank_website_entries": 0,
  "top_categories": [
   {
    "category": "christian_place_of_worship",
-   "places": 18,
-   "with_website": 6,
-   "without_website": 12,
-   "share_without_website": 0.6667
+   "places": 19,
+   "with_website": 5,
+   "without_website": 14,
+   "share_without_website": 0.7368
   },
   {
    "category": "religious_organization",
-   "places": 12,
-   "with_website": 3,
-   "without_website": 9,
-   "share_without_website": 0.75
+   "places": 17,
+   "with_website": 6,
+   "without_website": 11,
+   "share_without_website": 0.6471
   },
   {
    "category": "college_university",
    "places": 9,
-   "with_website": 2,
-   "without_website": 7,
-   "share_without_website": 0.7778
+   "with_website": 3,
+   "without_website": 6,
+   "share_without_website": 0.6667
   },
   {
    "category": "hotel",
@@ -65,10 +65,24 @@
   },
   {
    "category": "place_of_learning",
-   "places": 7,
+   "places": 6,
    "with_website": 1,
-   "without_website": 6,
-   "share_without_website": 0.8571
+   "without_website": 5,
+   "share_without_website": 0.8333
+  },
+  {
+   "category": "social_or_community_service",
+   "places": 6,
+   "with_website": 1,
+   "without_website": 5,
+   "share_without_website": 0.8333
+  },
+  {
+   "category": "government_office",
+   "places": 5,
+   "with_website": 0,
+   "without_website": 5,
+   "share_without_website": 1.0
   },
   {
    "category": "airport",
@@ -78,20 +92,6 @@
    "share_without_website": 0.5
   },
   {
-   "category": "civic_organization",
-   "places": 4,
-   "with_website": 1,
-   "without_website": 3,
-   "share_without_website": 0.75
-  },
-  {
-   "category": "government_office",
-   "places": 4,
-   "with_website": 0,
-   "without_website": 4,
-   "share_without_website": 1.0
-  },
-  {
    "category": "river",
    "places": 4,
    "with_website": 0,
@@ -99,41 +99,48 @@
    "share_without_website": 1.0
   },
   {
-   "category": "social_or_community_service",
-   "places": 4,
+   "category": "civic_organization",
+   "places": 3,
    "with_website": 1,
-   "without_website": 3,
-   "share_without_website": 0.75
+   "without_website": 2,
+   "share_without_website": 0.6667
   }
  ],
  "category_groups": [
   {
    "category": "cultural_and_historic",
-   "places": 32,
-   "with_website": 9,
-   "without_website": 23,
-   "share_without_website": 0.7188
+   "places": 38,
+   "with_website": 11,
+   "without_website": 27,
+   "share_without_website": 0.7105
   },
   {
    "category": "education",
    "places": 21,
-   "with_website": 4,
-   "without_website": 17,
-   "share_without_website": 0.8095
+   "with_website": 5,
+   "without_website": 16,
+   "share_without_website": 0.7619
   },
   {
    "category": "community_and_government",
-   "places": 13,
+   "places": 15,
    "with_website": 3,
-   "without_website": 10,
-   "share_without_website": 0.7692
+   "without_website": 12,
+   "share_without_website": 0.8
   },
   {
    "category": "shopping",
-   "places": 10,
+   "places": 9,
    "with_website": 2,
-   "without_website": 8,
-   "share_without_website": 0.8
+   "without_website": 7,
+   "share_without_website": 0.7778
+  },
+  {
+   "category": "travel_and_transportation",
+   "places": 8,
+   "with_website": 3,
+   "without_website": 5,
+   "share_without_website": 0.625
   },
   {
    "category": "lodging",
@@ -141,13 +148,6 @@
    "with_website": 2,
    "without_website": 5,
    "share_without_website": 0.7143
-  },
-  {
-   "category": "travel_and_transportation",
-   "places": 6,
-   "with_website": 2,
-   "without_website": 4,
-   "share_without_website": 0.6667
   },
   {
    "category": "services_and_business",
@@ -186,9 +186,9 @@
   }
  ],
  "run": {
-  "computed_at": "2026-11-28T14:12:51Z",
-  "query_seconds": 0.7,
-  "bytes_read": 884428,
+  "computed_at": "2026-12-28T14:17:37Z",
+  "query_seconds": 1.6,
+  "bytes_read": 622489,
   "get_requests": 8,
   "head_requests": 0
  }

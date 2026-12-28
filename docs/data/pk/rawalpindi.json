@@ -18,192 +18,192 @@
   73.215481,
   33.7272
  ],
- "overture_release": "2026-11-18.0",
+ "overture_release": "2026-12-16.0",
  "confidence_min": 0.5,
  "counts": {
-  "places": 19549,
-  "with_website": 8780,
-  "without_website": 10769,
-  "share_without_website": 0.5509,
-  "without_website_with_phone": 9003,
-  "without_website_with_social": 10634
+  "places": 20500,
+  "with_website": 8784,
+  "without_website": 11716,
+  "share_without_website": 0.5715,
+  "without_website_with_phone": 9648,
+  "without_website_with_social": 11293
  },
  "excluded": {
-  "below_confidence": 7294,
+  "below_confidence": 6710,
   "permanently_closed": 1
  },
- "uncategorised": 497,
- "blank_website_entries": 37,
+ "uncategorised": 562,
+ "blank_website_entries": 36,
  "top_categories": [
   {
    "category": "real_estate_service",
-   "places": 2197,
-   "with_website": 1014,
-   "without_website": 1183,
-   "share_without_website": 0.5385
+   "places": 2486,
+   "with_website": 1075,
+   "without_website": 1411,
+   "share_without_website": 0.5676
   },
   {
    "category": "restaurant",
-   "places": 1196,
-   "with_website": 275,
-   "without_website": 921,
-   "share_without_website": 0.7701
-  },
-  {
-   "category": "place_of_learning",
-   "places": 694,
-   "with_website": 338,
-   "without_website": 356,
-   "share_without_website": 0.513
+   "places": 1211,
+   "with_website": 266,
+   "without_website": 945,
+   "share_without_website": 0.7803
   },
   {
    "category": "professional_service",
-   "places": 691,
-   "with_website": 426,
-   "without_website": 265,
-   "share_without_website": 0.3835
+   "places": 747,
+   "with_website": 439,
+   "without_website": 308,
+   "share_without_website": 0.4123
+  },
+  {
+   "category": "place_of_learning",
+   "places": 688,
+   "with_website": 325,
+   "without_website": 363,
+   "share_without_website": 0.5276
   },
   {
    "category": "fashion_and_apparel_store",
-   "places": 624,
-   "with_website": 224,
-   "without_website": 400,
-   "share_without_website": 0.641
+   "places": 655,
+   "with_website": 238,
+   "without_website": 417,
+   "share_without_website": 0.6366
   },
   {
    "category": "travel_service",
-   "places": 543,
-   "with_website": 342,
-   "without_website": 201,
-   "share_without_website": 0.3702
+   "places": 570,
+   "with_website": 340,
+   "without_website": 230,
+   "share_without_website": 0.4035
   },
   {
    "category": "college_university",
-   "places": 499,
-   "with_website": 336,
-   "without_website": 163,
-   "share_without_website": 0.3267
-  },
-  {
-   "category": "financial_service",
-   "places": 488,
-   "with_website": 250,
-   "without_website": 238,
-   "share_without_website": 0.4877
+   "places": 511,
+   "with_website": 332,
+   "without_website": 179,
+   "share_without_website": 0.3503
   },
   {
    "category": "hotel",
-   "places": 445,
-   "with_website": 159,
-   "without_website": 286,
-   "share_without_website": 0.6427
+   "places": 469,
+   "with_website": 174,
+   "without_website": 295,
+   "share_without_website": 0.629
   },
   {
    "category": "event_or_party_service",
-   "places": 437,
+   "places": 461,
    "with_website": 175,
-   "without_website": 262,
-   "share_without_website": 0.5995
+   "without_website": 286,
+   "share_without_website": 0.6204
+  },
+  {
+   "category": "personal_or_beauty_service",
+   "places": 456,
+   "with_website": 152,
+   "without_website": 304,
+   "share_without_website": 0.6667
   }
  ],
  "category_groups": [
   {
    "category": "services_and_business",
-   "places": 6660,
-   "with_website": 3533,
-   "without_website": 3127,
-   "share_without_website": 0.4695
+   "places": 7021,
+   "with_website": 3534,
+   "without_website": 3487,
+   "share_without_website": 0.4967
   },
   {
    "category": "shopping",
-   "places": 2602,
-   "with_website": 978,
-   "without_website": 1624,
-   "share_without_website": 0.6241
+   "places": 2699,
+   "with_website": 963,
+   "without_website": 1736,
+   "share_without_website": 0.6432
   },
   {
    "category": "education",
-   "places": 2227,
-   "with_website": 1260,
-   "without_website": 967,
-   "share_without_website": 0.4342
+   "places": 2286,
+   "with_website": 1243,
+   "without_website": 1043,
+   "share_without_website": 0.4563
   },
   {
    "category": "food_and_drink",
-   "places": 2050,
-   "with_website": 526,
-   "without_website": 1524,
-   "share_without_website": 0.7434
+   "places": 2102,
+   "with_website": 510,
+   "without_website": 1592,
+   "share_without_website": 0.7574
   },
   {
    "category": "health_care",
-   "places": 1270,
-   "with_website": 538,
-   "without_website": 732,
-   "share_without_website": 0.5764
+   "places": 1328,
+   "with_website": 543,
+   "without_website": 785,
+   "share_without_website": 0.5911
   },
   {
    "category": "travel_and_transportation",
-   "places": 1053,
-   "with_website": 534,
-   "without_website": 519,
-   "share_without_website": 0.4929
+   "places": 1103,
+   "with_website": 531,
+   "without_website": 572,
+   "share_without_website": 0.5186
   },
   {
    "category": "lodging",
-   "places": 803,
-   "with_website": 266,
-   "without_website": 537,
-   "share_without_website": 0.6687
+   "places": 879,
+   "with_website": 279,
+   "without_website": 600,
+   "share_without_website": 0.6826
   },
   {
    "category": "community_and_government",
-   "places": 647,
-   "with_website": 299,
-   "without_website": 348,
-   "share_without_website": 0.5379
+   "places": 702,
+   "with_website": 315,
+   "without_website": 387,
+   "share_without_website": 0.5513
   },
   {
    "category": "lifestyle_services",
-   "places": 594,
-   "with_website": 218,
-   "without_website": 376,
-   "share_without_website": 0.633
+   "places": 633,
+   "with_website": 224,
+   "without_website": 409,
+   "share_without_website": 0.6461
   },
   {
    "category": "cultural_and_historic",
-   "places": 502,
-   "with_website": 132,
-   "without_website": 370,
-   "share_without_website": 0.7371
+   "places": 517,
+   "with_website": 134,
+   "without_website": 383,
+   "share_without_website": 0.7408
   },
   {
    "category": "sports_and_recreation",
-   "places": 427,
-   "with_website": 130,
-   "without_website": 297,
-   "share_without_website": 0.6956
+   "places": 439,
+   "with_website": 127,
+   "without_website": 312,
+   "share_without_website": 0.7107
   },
   {
    "category": "arts_and_entertainment",
-   "places": 179,
-   "with_website": 71,
-   "without_website": 108,
-   "share_without_website": 0.6034
+   "places": 191,
+   "with_website": 74,
+   "without_website": 117,
+   "share_without_website": 0.6126
   },
   {
    "category": "geographic_entities",
    "places": 38,
-   "with_website": 6,
-   "without_website": 32,
-   "share_without_website": 0.8421
+   "with_website": 5,
+   "without_website": 33,
+   "share_without_website": 0.8684
   }
  ],
  "run": {
-  "computed_at": "2026-11-28T14:12:43Z",
-  "query_seconds": 0.8,
+  "computed_at": "2026-12-28T14:17:13Z",
+  "query_seconds": 2.4,
   "bytes_read": 2621440,
-  "get_requests": 22,
+  "get_requests": 35,
   "head_requests": 0
  }
 }
